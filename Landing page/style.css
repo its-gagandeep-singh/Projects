@@ -1,0 +1,257 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    width: 100%;
+    min-height: 100vh; 
+    color: #111;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav h2 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    cursor: pointer;
+    color: white;
+}
+nav {
+    height: 80px; 
+    padding: 0 2.5rem;
+    background-color: #111;
+    color: #bbadad;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-items {
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+.nav-items a {
+    text-decoration: none;
+    color: #888;
+}
+.nav-items .nav-last-item {
+    color: black;
+    font-weight: 500;
+    font-size: 0.9rem;
+    padding: 0.5rem 1.4rem;
+    background-color: #FFC727;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 2px;
+}
+.icon {
+    display: none;
+}
+main {
+    color: black;
+    width: 100%;
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+}
+.left, .right {
+    width: 50%;
+    min-height: 80vh;
+}
+.left {
+    padding: 3rem 7rem;
+}
+.left h1 {
+    font-size: 2.5rem;
+    margin-top: 2rem;
+}
+.left p {
+    font-size: 1rem;
+    color: #7d7979;
+    line-height: 25px;
+    margin-top: 1rem;
+    width: 100%; 
+    max-width: 550px;
+}
+.left span {
+    color: #f8a41d;
+}
+.left button {
+    color: white;
+    font-style: italic;
+    font-weight: 700;
+    background-color: #f6c02c;
+    border: none;
+    padding: 1rem;
+    margin-top: 2.5rem;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: transform 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+.left .left-videos {
+    display: flex;
+    margin-top: 8rem;
+    gap: 10px;
+}
+video {
+    max-width: 65px;
+    width: 100%;
+}
+.right img {
+    display: block;
+    width: 80%;
+    height: auto;
+}
+.menu { /* hide on desktop screens' */
+    display: none;
+}
+
+@media (hover:hover) {  /* to prevent hover stuck on non-cursor screens like mobile */
+    .left button:hover {
+        transform: scale(1.03) translateY(-5px);
+        box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.7);
+    }
+    nav .nav-items a:hover {
+        transform: scale(1.04) translateY(-2px);
+        color: white;
+    }
+    .menu a:hover {
+        transform: translateY(-7px);
+        border: 3px solid white;
+        border-image: linear-gradient(to right, red, blue), 1;
+    }
+}
+@media (hover:none) {
+     .left button:active {
+        transform: scale(1.05);
+    }
+}
+
+@media screen and (max-width: 750px) {
+    nav {
+        width: 100%;
+        height: 70px;
+        padding: 0 2rem; 
+        position: fixed;
+        top: 0;
+    }
+    .nav-items {
+        display: none;
+    }
+    nav h2 { 
+        font-size: 1.4rem; 
+    }
+    .icon {
+        display: block;
+        font-size: 1.5rem;
+        cursor: pointer;
+        color: white;
+    }
+    main {
+        width: 100%;
+        min-height: 100vh;
+        flex-direction: column;
+        padding-top: 90px;
+    }
+    .left {
+        width: 100%;
+        padding: 2rem 2rem;
+        min-height: 40vh;
+    }
+    .left p {
+        font-size: 0.7rem;
+        line-height: 20px;
+    }
+    .left h1 {
+        font-size: 1.7rem;
+        margin: 0;
+        padding: 0;
+    }
+    .left button {
+        font-size: 0.8rem;
+        font-weight: 600;
+        padding: 0.7rem;
+    }    
+    .left .left-videos {
+        margin-top: 4rem;
+        gap: 3px;
+    }
+    video {
+        width: 50px;
+    }
+    .right {
+        width: 100%;
+        min-height: 30vh;
+    }
+    .right img {
+        margin: 0 auto;
+        width: 75%;
+    }
+    .menu {
+        background: linear-gradient(#333, #222, #111);
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: sticky;
+        margin: 0 auto;
+        top: 71px;
+        min-height:  41vh;
+        line-height: 55px;
+        transition: 0.4s ease;
+        border: 3px solid black;
+    }
+    .hide {
+        display: none;
+    }
+    .menu a {
+        width: 100%;
+        text-align: center;
+        text-decoration: none;
+        color: white;
+        transition: transform 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+    }
+    .menu .menu-button {
+        font-size: 0.7rem;
+        padding: 0.3rem 1rem;
+        margin: 0.8em;
+        border: none;
+        cursor: pointer;
+    }
+}
+
+@media screen and (min-width: 751px) and (max-width: 1020px) {
+    nav h4 {
+        font-size: 2rem;
+    }
+    .left, .right {
+        width: 50%;
+    }
+    .left h1 {
+        font-size: 1.8rem;
+        margin-top: 0.5rem;
+    }
+    .left p {
+        margin-top: 0.5rem;
+        font-size: 0.8rem;
+    }
+    .left {
+        padding: 3rem 2.5rem;
+    }
+    .left .left-videos {
+        margin-top: 5rem;
+    }
+    .left button {
+        padding: 0.8rem;
+    }
+    .right {
+        display: flex;
+        align-items: center;
+    }
+    .right img {
+        width: 90%;
+        margin: 0;        
+    }
+}
