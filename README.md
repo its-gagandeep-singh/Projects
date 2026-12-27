@@ -1,16 +1,28 @@
-# Web Development Projects
+# Projects
 
-Welcome to my personal projects repository! This is a collection of frontend and full-stack web applications built to practice coding, solve problems, and refine my development skills.
+A collection of frontend web development mini-projects built with HTML, CSS, and JavaScript.
 
----
+## Project List
 
-## 🚀 Projects List
+| # | Project | Description | Folder |
+| - | :--- | :--- | :--- |
+| 1 | **Landing Page** | A responsive web landing page layout. | [View Code](./Landing%20page) |
+| 2 | **Make Circle Where User Clicks** | An interactive app that generates a circle wherever the user clicks on the screen. | [View Code](./MakeCircleWhereUserClick) |
+| 3 | **Counter App** | A simple counter application to increment, decrement, and reset values. | [View Code](./p1_counter_app) |
+| 4 | **Digital Clock** | A live digital clock displaying the current time. | [View Code](./p2_digital_clock) |
+| 5 | **Random Color Generator** | Generates random colors dynamically on user interaction. | [View Code](./p3_random_color) |
+| 6 | **Calculator** | A functional web calculator for basic arithmetic operations. | [View Code](./p4_calculator) |
+| 7 | **Rock Paper Scissors** | A classic Rock-Paper-Scissors game played against the computer. | [View Code](./rockPaperScissor) |
+| 8 | **Tic-Tac-Toe** | An interactive Tic-Tac-Toe game built for the browser. | [View Code](./tic-tac-toe) |
 
-### 1. Tic Tac Toe Game
-A classic, interactive, responsive Tic Tac Toe game built using core web technologies.
-*   **Technologies Used:** HTML5, CSS3, JavaScript (ES6+)
-*   **Key Features:** 
-    *   Clean, modern, minimalist UI with dynamic background styling.
-    *   Responsive design optimized for both mobile and desktop screens.
-    *   Interactive grid layout using responsive viewport sizing (`vmin`).
-*   **Live Demo:** <a href="https://tictactoe-game-lac.vercel.app/" target="_blank">View Live Site</a>
+## Tech Stack
+
+- **HTML5**
+- **CSS3**
+- **JavaScript (ES6+)**
+
+## How to Run Locally
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/its-gagandeep-singh/Projects.git](https://github.com/its-gagandeep-singh/Projects.git)
