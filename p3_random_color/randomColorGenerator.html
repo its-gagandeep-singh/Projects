@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0; 
+            margin: 0; 
+            box-sizing: border-box; 
+        } 
+        body {
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh;
+            flex-direction: column; 
+            gap: 15px; 
+            background-color: grey; 
+        }
+        .btn {
+            padding: 5px 15px; 
+            border: none; 
+            border-radius: 15px; 
+            cursor: pointer; 
+            opacity: 1; 
+            transition: opacity 3s ease; 
+        }
+        .btn:hover {
+            opacity: 0.8; 
+        }
+        .msg {
+            width: 20%; 
+            height: 10vh; 
+            position: absolute; 
+            top: 15px; 
+            left: 40%; 
+            border: 2px solid #333;
+            border-radius: 16px;
+            text-align: center; 
+            padding-top: 15px; 
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            background: #ffffff;
+            color: #1e293b;
+            opacity: 1; 
+            /* visibility: hidden;   */
+            cursor: pointer; 
+            opacity: 1; 
+            transition: opacity 2.8s ease; 
+            display: none; 
+        }
+        .active-state {
+            opacity: 0; 
+            display: block; 
+        }
+    </style>
+</head>
+<body>
+    <section class="msg ">
+        <h2>Clicked !</h2>
+    </section>
+
+    <span>Click to generate a random color</span>
+    <button class="btn">Change</button>
+    <script>
+        const change = document.querySelector('.btn')
+        const sectionElement = document.querySelector('.msg')
+        const hexNumber = '0123456789ABCDEF'
+        let timer 
+        change.addEventListener('click', () => {
+            let color = '#'
+
+            for(let i = 0; i < 6; i++) {
+                const random = Math.floor(Math.random() * hexNumber.length)
+                color += hexNumber[random]
+            }
+            document.body.style.backgroundColor = color
+            sectionElement.style.display = 'block' // to show
+            clearTimeout(timer)
+            timer = setTimeout(() => {
+                sectionElement.style.display = 'none' // to hide
+            }, 1000);
+
+
+            // // to add effect to click pop msg
+            // sectionElement.classList.remove('active-state')
+            // setTimeout(() => {
+            //     sectionElement.classList.add('active-state')
+            // }, 2000);
+        })
+        
+
+    </script>
+</body>
+</html>
+
+
+<!-- 
+    Logic : 
+        1. Using hex number system 
+        2. Assin all 16 hex symbol in string variable 
+        3. when button click, generate a random number(index) 
+        4. use random index and get a random value from hex symbol (1-16) variable using that index 
+        5. append the random value in the color variable 
+
+
+-->

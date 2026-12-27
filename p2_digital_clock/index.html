@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>clock</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <button class="changeColor">Mode</button>
+
+    <!-- Clock Section -->
+    <section class="clock">
+      <div class="clock-container">
+        <span id="hours"></span>:<span id="minutes"></span>:<span
+          id="seconds"
+        ></span>
+        <span class="ampm"></span>
+      </div>
+      <div class="format">
+        <button class="twelve-format">12 hours clock format</button>
+        <button class="twentyFour-format">24 hours clock format</button>
+      </div>
+    </section>
+
+    <!-- Bottom Navigation  -->
+    <section class="navigation-bar">
+      <button id="timer" class="nav-buttons">Timer</button>
+      <button id="clock" class="nav-buttons clicked">Clock</button>
+      <button id="alarm" class="nav-buttons">Alarm</button>
+    </section>
+
+    <!-- Timer section  -->
+    <section class="timer hide">
+      <div class="timer-layout">
+        <span id="timer-hours"></span>:<span id="timer-minutes"></span>:<span
+          id="timer-seconds"
+        ></span>
+      </div>
+        <div class="icon">
+          <i class="fa-regular fa-circle-play play"></i>
+          <i class="fa-regular fa-circle-pause pause hide-timer-icon"></i>
+          <i class="fa-regular fa-circle-stop stop hide-timer-icon"></i>
+      </div>
+    </section>
+
+    <!-- Alarm Section -->
+    <section class="alarm hide">
+      <h4>Coming Soon...</h4>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>

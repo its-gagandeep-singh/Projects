@@ -1,0 +1,72 @@
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 20px;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #10172a, #252044, #172c3c);
+  font-family: Arial, sans-serif;
+}
+
+/* Remove container visually */
+.container {
+  display: contents;
+}
+
+.text {
+  display: none;
+}
+
+/* Button common styling */
+button {
+  position: fixed;
+  top: 18px;
+  width: auto;
+  min-width: 72px;
+  padding: 7px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  z-index: 10;
+}
+
+/* Reset button */
+.reset {
+  right: 105px;
+  background: #d14b67;
+}
+
+.reset:hover {
+  background: #f05b7a;
+  box-shadow: 0 5px 18px rgba(240, 91, 122, 0.4);
+  transform: translateY(-3px);
+}
+
+/* Change button */
+.toggle {
+  right: 18px;
+  background: #168f87;
+}
+
+.toggle:hover {
+  background: #20b5a8;
+  box-shadow: 0 5px 18px rgba(32, 181, 168, 0.4);
+  transform: translateY(-3px);
+}
+
+/* Click effect */
+button:active {
+  transform: scale(0.94);
+}
