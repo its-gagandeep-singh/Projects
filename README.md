@@ -6,7 +6,7 @@ A collection of frontend web development mini-projects built with HTML, CSS, and
 
 | # | Project | Description | Folder | Live Demo |
 | - | :--- | :--- | :--- | :--- |
-| 1 | **Landing Page** | A responsive web landing page layout. | [View Code](.Projects/Landing%20page) | [Live Demo](https://tictactoe-game-lac.vercel.app/) |
+| 1 | **Landing Page** | A responsive web landing page layout. | [View Code](./Landing%20page) | [Live Demo](https://tictactoe-game-lac.vercel.app/) |
 | 2 | **Make Circle Where User Clicks** | An interactive app that generates a circle wherever the user clicks on the screen. | [View Code](./MakeCircleWhereUserClick) | [Live Demo]() |
 | 3 | **Counter App** | A simple counter application to increment, decrement, and reset values. | [View Code](./p1_counter_app) | [Live Demo]() |
 | 4 | **Digital Clock** | A live digital clock displaying the current time. | [View Code](./p2_digital_clock) | [Live Demo]() |
